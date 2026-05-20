@@ -47,3 +47,10 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Papers Folder
+Papers/*
+
+# Most Raw data
+*.csv
+*.xlsx
